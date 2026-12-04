@@ -82,7 +82,7 @@ function allowedApiHosts(): string[] {
  *
  * @throws {UntrustedApiHostError}
  */
-export function assertCredentialTarget(url: string): void {
+function assertCredentialTarget(url: string): void {
   let parsed: URL;
   try {
     parsed = new URL(url);

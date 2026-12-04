@@ -20,7 +20,7 @@ interface ProjectWithCounts {
   created_at: string;
 }
 
-export async function fetchOrgs(): Promise<OrgWithMemberCount[]> {
+async function fetchOrgs(): Promise<OrgWithMemberCount[]> {
   const token = await getToken();
   return apiRequest<OrgWithMemberCount[]>('/orgs', { token });
 }
